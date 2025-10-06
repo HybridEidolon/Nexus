@@ -244,4 +244,16 @@ PROXY HRESULT __stdcall D3D11CoreRegisterLayers(const void* unknown0, DWORD unkn
 
 	return s_CoreRegisterLayers(unknown0, unknown1);
 }
+
+PROXY BOOL __stdcall SKPlugIn_Init(HMODULE hSpecialK)
+{
+	Main::Initialize(EProxyFunction::SKPI_INIT);
+	return TRUE;
+}
+
+PROXY BOOL __stdcall SKPlugIn_Shutdown(LPVOID user)
+{
+	Main::Shutdown(1);
+	return TRUE;
+}
 #pragma warning( pop )

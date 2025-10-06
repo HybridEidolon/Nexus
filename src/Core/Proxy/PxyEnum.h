@@ -28,6 +28,10 @@ enum class EProxyFunction : uint32_t
 
 	/* DXGI */
 	/* TODO */
+
+	/* SpecialK Plugin Interface */
+	SKPI_INIT,
+	SKPI_SHUTDOWN,
 };
 
 #endif

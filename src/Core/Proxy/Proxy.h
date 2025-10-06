@@ -91,4 +91,18 @@ PROXY HRESULT __stdcall D3D11CoreRegisterLayers(
 	DWORD       unknown1
 );
 
+///----------------------------------------------------------------------------------------------------
+/// (PROXY) SKPlugIn_Init - SpecialK Plugin Interface
+///----------------------------------------------------------------------------------------------------
+PROXY BOOL __stdcall SKPlugIn_Init(
+	HMODULE hSpecialK
+);
+
+///----------------------------------------------------------------------------------------------------
+/// (PROXY) SKPlugIn_Shutdown - SpecialK Plugin Interface
+///----------------------------------------------------------------------------------------------------
+PROXY BOOL __stdcall SKPlugIn_Shutdown(
+	LPVOID user
+);
+
 #endif
